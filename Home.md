@@ -33,4 +33,4 @@ Selvitä, minkä nimisiä ovat erilaiset sulkeet (bracket) ja tee niistä tauluk
 Kaarisulku | Round bracket | `(` , `)`-merkit: lisähuomautus, lisävaihtoehto, täsmennystä | Shift + `8-9`-merkit
 Hakasulku | Box bracket | `[` , `]`-merkit: täsmennystä kaarisuluissa olevissa asioista | Alt Gr + `8-9`-merkit
 Aaltosulkeet | Curly bracket | `{` , `}`-merkit: halutaan listata luettelosta tietyt asiat | Alt Gr + `7`-`0`-merkit
-Kulmasulkeet (pienempi tai suurempi) | Angle bracket | `<` , `>`-merkit: käytetään matemaattisissa laskuissa | `<` , Shift + `>`-merkit
+Kulmasulkeet (pienempi tai suurempi merkki) | Angle bracket | `<` , `>`-merkit: käytetään matemaattisissa laskuissa | `<` , Shift + `>`-merkit
