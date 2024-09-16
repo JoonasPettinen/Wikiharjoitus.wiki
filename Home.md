@@ -15,6 +15,7 @@ Taulukot luodaan pystyviivojen `|` ja tavuviivojen `-` avulla. Seuraavassa esime
 Shift | Vaihto | Iso kirjain tai näppäinhatun ylempi merkki
 Backspace | Askelpalautin | Poistaa kirjaimen kursorin vasemmalta puolelta
 Delete | Korjausnäppäin | Poistaa kirjaimen kursorin oikealta puolelta
+
 Space(bar) | Välilyönti | Tyhjä väli tai pelkkä aksenttimerkki
 Tabulator (tab) | Sarkausnäppäin (sarkain) | Tyhjää, esim 4 väliä
 Tilde | Tilde, nasaali, liudentuma | `~`-merkki
@@ -32,3 +33,4 @@ Selvitä, minkä nimisiä ovat erilaiset sulkeet (bracket) ja tee niistä tauluk
 Kaarisulku | Round bracket | `(` , `)`-merkit: lisähuomautus, lisävaihtoehto, täsmennystä | Shift + `8-9`-merkit
 Hakasulku | Box bracket | `[` , `]`-merkit: täsmennystä kaarisuluissa olevissa asioista | Alt Gr + `8-9`-merkit
 Aaltosulkeet | Curly bracket | `{` , `}`-merkit: halutaan listata luettelosta tietyt asiat | Alt Gr + `7`-`0`-merkit
+Kulmasulkeet (pienempi tai suurempi) | Angle bracket | `<` , `>`-merkit: käytetään matemaattisissa laskuissa | `<` , Shift + `>`-merkit
