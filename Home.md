@@ -23,3 +23,12 @@ Back tick | Accent grav | `-merkki Markdown: koodin alku ja loppu
 Tick |Accent equ | ´`´-merkki
 Slash |Kauttaviiva | `/`-merkki
 Back slash | Kenoviiva | `\`-merkki
+
+## Sulkutaulukko
+Selvitä, minkä nimisiä ovat erilaiset sulkeet (bracket) ja tee niistä taulukko, johon tulee 3 saraketta: Nimi suomeksi, Nimi englanniksi ja Symboli ja näppäinkomento
+
+| Suomi | Englanti | Käyttötarkoitus | Näppäinkometo
+|---|---|---|---|
+Kaarisulku | Round bracket | `(` , `)`-merkit: lisähuomautus, lisävaihtoehto, täsmennystä | Shift + `8-9`-merkit
+Hakasulku | Box bracket | `[` , `]`-merkit: täsmennystä kaarisuluissa olevissa asioista | Alt Gr + `8-9`-merkit
+Aaltosulkeet | Curly bracket | `{` , `}`-merkit: halutaan listata luettelosta tietyt asiat | Alt Gr + `7`-`0`-merkit
