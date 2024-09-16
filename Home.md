@@ -15,7 +15,6 @@ Taulukot luodaan pystyviivojen `|` ja tavuviivojen `-` avulla. Seuraavassa esime
 Shift | Vaihto | Iso kirjain tai näppäinhatun ylempi merkki
 Backspace | Askelpalautin | Poistaa kirjaimen kursorin vasemmalta puolelta
 Delete | Korjausnäppäin | Poistaa kirjaimen kursorin oikealta puolelta
-
 Space(bar) | Välilyönti | Tyhjä väli tai pelkkä aksenttimerkki
 Tabulator (tab) | Sarkausnäppäin (sarkain) | Tyhjää, esim 4 väliä
 Tilde | Tilde, nasaali, liudentuma | `~`-merkki
@@ -34,3 +33,10 @@ Kaarisulku | Round bracket | `(` , `)`-merkit: lisähuomautus, lisävaihtoehto, 
 Hakasulku | Box bracket | `[` , `]`-merkit: täsmennystä kaarisuluissa olevissa asioista | Alt Gr + `8-9`-merkit
 Aaltosulkeet | Curly bracket | `{` , `}`-merkit: halutaan listata luettelosta tietyt asiat | Alt Gr + `7`-`0`-merkit
 Kulmasulkeet (pienempi tai suurempi merkki) | Angle bracket | `<` , `>`-merkit: käytetään matemaattisissa laskuissa | `<` , Shift + `>`-merkit
+
+> :warning: Githubin markdown ei tue ylä- ja alaindeksejä normaalilla tavalla, vaan joudumme käyttämään ##html""-tageja niiden tekemiseen.
+
+## Ala- ja yläindeksit
+Indeksiin tulevat kirjaimet ja numerot vaativat html-tagien käyttämistä. Yläindeksi (superscript) saadaan aikaiseksi `</sup>`avulla. Alaindeksi (subscript) taas tehdään `<sub> indeksi </sub> merkinnällä.
+
+Esimerkiksi neliömetri on m<sup>2</sup> tai veden kemiallinen kaava H<sub>2</sub>0
