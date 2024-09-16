@@ -37,6 +37,8 @@ Kulmasulkeet (pienempi tai suurempi merkki) | Angle bracket | `<` , `>`-merkit: 
 > :warning: Githubin markdown ei tue ylä- ja alaindeksejä normaalilla tavalla, vaan joudumme käyttämään ##html""-tageja niiden tekemiseen.
 
 ## Ala- ja yläindeksit
-Indeksiin tulevat kirjaimet ja numerot vaativat html-tagien käyttämistä. Yläindeksi (superscript) saadaan aikaiseksi `</sup>`avulla. Alaindeksi (subscript) taas tehdään <sub> indeksi </sub> merkinnällä.
+Indeksiin tulevat kirjaimet ja numerot vaativat html-tagien käyttämistä. Yläindeksi (superscript) saadaan aikaiseksi `</sup>`avulla. Alaindeksi (subscript) taas tehdään `<sub> indeksi </sub>` merkinnällä.
 
 Esimerkiksi neliömetri on m<sup>2</sup> tai veden kemiallinen kaava H<sub>2</sub>0
+
+https://senjaopettaa.fi/wp-content/uploads/2011/07/istock_000007185653xsmall.jpg?w=500
