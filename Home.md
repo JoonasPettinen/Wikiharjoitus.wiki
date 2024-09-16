@@ -42,3 +42,6 @@ Indeksiin tulevat kirjaimet ja numerot vaativat html-tagien käyttämistä. Ylä
 Esimerkiksi neliömetri on m<sup>2</sup> tai veden kemiallinen kaava H<sub>2</sub>0
 
 ![image](https://senjaopettaa.fi/wp-content/uploads/2011/07/istock_000007185653xsmall.jpg?w=500)
+![Näyttökuva 2024-09-16 133404](https://github.com/user-attachments/assets/c6633c84-810e-4987-9914-aba91c5681a5)
+![Näyttökuva 2024-09-16 133431](https://github.com/user-attachments/assets/96310ecc-d1e6-441c-a1d0-635daac7a138)
+![Näyttökuva 2024-09-16 134618](https://github.com/user-attachments/assets/e3923a98-ca3f-42c5-b38f-cd6a6ee089d5)
